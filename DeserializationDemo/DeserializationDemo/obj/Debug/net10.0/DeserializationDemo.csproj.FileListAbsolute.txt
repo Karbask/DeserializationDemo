@@ -1,0 +1,14 @@
+C:\Workspace\cSharProjects\DeserializationDemo\DeserializationDemo\bin\Debug\net10.0\DeserializationDemo.exe
+C:\Workspace\cSharProjects\DeserializationDemo\DeserializationDemo\bin\Debug\net10.0\DeserializationDemo.deps.json
+C:\Workspace\cSharProjects\DeserializationDemo\DeserializationDemo\bin\Debug\net10.0\DeserializationDemo.runtimeconfig.json
+C:\Workspace\cSharProjects\DeserializationDemo\DeserializationDemo\bin\Debug\net10.0\DeserializationDemo.dll
+C:\Workspace\cSharProjects\DeserializationDemo\DeserializationDemo\bin\Debug\net10.0\DeserializationDemo.pdb
+C:\Workspace\cSharProjects\DeserializationDemo\DeserializationDemo\obj\Debug\net10.0\DeserializationDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Workspace\cSharProjects\DeserializationDemo\DeserializationDemo\obj\Debug\net10.0\DeserializationDemo.AssemblyInfoInputs.cache
+C:\Workspace\cSharProjects\DeserializationDemo\DeserializationDemo\obj\Debug\net10.0\DeserializationDemo.AssemblyInfo.cs
+C:\Workspace\cSharProjects\DeserializationDemo\DeserializationDemo\obj\Debug\net10.0\DeserializationDemo.csproj.CoreCompileInputs.cache
+C:\Workspace\cSharProjects\DeserializationDemo\DeserializationDemo\obj\Debug\net10.0\DeserializationDemo.dll
+C:\Workspace\cSharProjects\DeserializationDemo\DeserializationDemo\obj\Debug\net10.0\refint\DeserializationDemo.dll
+C:\Workspace\cSharProjects\DeserializationDemo\DeserializationDemo\obj\Debug\net10.0\DeserializationDemo.pdb
+C:\Workspace\cSharProjects\DeserializationDemo\DeserializationDemo\obj\Debug\net10.0\DeserializationDemo.genruntimeconfig.cache
+C:\Workspace\cSharProjects\DeserializationDemo\DeserializationDemo\obj\Debug\net10.0\ref\DeserializationDemo.dll
